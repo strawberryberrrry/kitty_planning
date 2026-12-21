@@ -1,5 +1,5 @@
 // Котоплан: работает офлайн и показывает уведомления
-const C='kotoplan-1';
+const C='kotoplan-2';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
